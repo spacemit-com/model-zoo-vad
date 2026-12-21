@@ -45,4 +45,4 @@ dev = [
 Homepage = "https://github.com/spacemit/vad"
 
 [tool.setuptools.package-data]
-spacemit_vad = ["model_manifest.json"]
+spacemit_vad = ["model_manifest.json", "benchmarks.json"]
