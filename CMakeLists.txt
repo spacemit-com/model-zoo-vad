@@ -261,6 +261,7 @@ if(BUILD_VAD_PYTHON)
                 ${CMAKE_CURRENT_SOURCE_DIR}/python/setup.py
                 ${CMAKE_CURRENT_SOURCE_DIR}/python/pyproject.toml
                 ${CMAKE_CURRENT_SOURCE_DIR}/python/spacemit_vad/__init__.py
+                ${CMAKE_CURRENT_SOURCE_DIR}/python/spacemit_vad/model_manifest.json
             VERBATIM
             COMMENT "Building spacemit_vad wheel into ${VAD_WHEEL_OUTPUT_DIR}"
         )

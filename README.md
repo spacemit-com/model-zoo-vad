@@ -37,17 +37,14 @@ sudo apt-get install -y build-essential cmake libcurl4-openssl-dev
 
 使用 Silero VAD 时需将模型放到默认路径 **`~/.cache/models/vad/silero/silero_vad.onnx`**；首次运行可自动下载，也可从镜像提前下载。
 
-**模型源：**
-- **进迭时空镜像（推荐）**：<https://archive.spacemit.com/spacemit-ai/model_zoo/vad/>  
-  提供 VAD 模型压缩包，下载后解压到默认目录即可，例如：
-  ```bash
-  mkdir -p ~/.cache/models/vad
-  cd ~/.cache/models/vad
-  wget https://archive.spacemit.com/spacemit-ai/model_zoo/vad/silero.tar.gz
-  tar -xzf silero.tar.gz
-  ```
-  解压后需得到 `silero/` 目录（内含 `silero_vad.onnx`），即默认路径 `~/.cache/models/vad/silero/`。
-- **其他渠道**：从 Silero 官方或内部渠道获取模型，拷贝至上述目录。
+```bash
+mkdir -p ~/.cache/models/vad/silero
+wget -P ~/.cache/models/vad/silero https://archive.spacemit.com/spacemit-ai/model_zoo/vad/silero/silero_vad.onnx
+```
+
+也可以从 Silero 官方或其他渠道获取模型，拷贝至上述路径。
+
+Python wheel 随包提供[模型清单](python/spacemit_vad/model_manifest.json)，包含 Silero VAD 的中英文简介、支持平台、下载地址和校验信息。应用可直接读取 `spacemit_vad/model_manifest.json`，无需加载原生库。权重仍单独下载。
 
 ### 2.3. 测试
 
