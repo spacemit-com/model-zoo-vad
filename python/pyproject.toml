@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "spacemit_vad"
-version = "1.0.1"
+version = "1.0.2"
 description = "SpacemiT VAD (Voice Activity Detection) Python bindings"
 readme = "README.md"
 requires-python = ">=3.8"
@@ -45,4 +45,4 @@ dev = [
 Homepage = "https://github.com/spacemit/vad"
 
 [tool.setuptools.package-data]
-spacemit_vad = ["model_manifest.json"]
+spacemit_vad = ["model_manifest.json", "benchmarks.json"]

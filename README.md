@@ -67,13 +67,13 @@ mm
 构建完成后，除安装到 `output/staging` 外，wheel 包也会输出到 SDK 根目录下的 `output/dist/`。例如：
 
 ```bash
-output/dist/spacemit_vad-1.0.1-xxx.whl
+output/dist/spacemit_vad-1.0.2-xxx.whl
 ```
 
 如需在当前虚拟环境中安装该 Python 包，可执行：
 
 ```bash
-pip install output/dist/spacemit_vad-1.0.1-xxx.whl
+pip install output/dist/spacemit_vad-1.0.2-xxx.whl
 ```
 
 **运行**：运行前在 SDK 根目录执行 `source build/envsetup.sh`，使 PATH 与库路径指向 `output/staging`，然后可执行：
@@ -85,7 +85,7 @@ vad_simple_demo
 
 **Python 示例**（推荐先安装 wheel 包）：
 ```bash
-pip install output/dist/spacemit_vad-1.0.1-xxx.whl
+pip install output/dist/spacemit_vad-1.0.2-xxx.whl
 python vad/python/examples/vad_file_demo.py
 ```
 
@@ -132,7 +132,7 @@ make -j$(nproc)
 | 产物 | 说明 |
 | ---- | ---- |
 | `include/vad_service.h` | **C++ API 头文件**，应用侧只需包含此头文件并链接下方库即可调用 |
-| `output/dist/spacemit_vad-1.0.1-xxx.whl` | Python wheel 包，可直接 `pip install` 后在业务代码中 `import spacemit_vad` |
+| `output/dist/spacemit_vad-1.0.2-xxx.whl` | Python wheel 包，可直接 `pip install` 后在业务代码中 `import spacemit_vad` |
 | `build/lib/libvad.a` | C++ 核心库，链接时使用 |
 | `build/lib/libsilero_vad.a` | Silero 后端库，链接时使用 |
 | `build/python/spacemit_vad/` | Python 包，`make vad-install-python` 安装后 `import spacemit_vad` |
@@ -162,7 +162,7 @@ engine->Stop();
 **Python**：推荐优先安装构建出的 wheel 包后再使用，详见 `python/examples/` 与 [API.md](API.md)。
 
 ```bash
-pip install output/dist/spacemit_vad-1.0.1-xxx.whl
+pip install output/dist/spacemit_vad-1.0.2-xxx.whl
 python vad/python/examples/vad_file_demo.py
 ```
 
@@ -209,6 +209,7 @@ target_include_directories(your_target PRIVATE ${VAD_SOURCE_DIR}/include)
 
 | 版本   | 说明 |
 | ------ | ---- |
+| 1.0.2  | Python wheel 增加 Silero 在 K3 上的参考处理时间和实时率。 |
 | 1.0.1  | Python wheel 随包提供 Silero VAD 模型清单，包含中英文简介、支持平台和下载校验信息。 |
 | 1.0.0  | 提供 C++ / Python 接口，支持 Silero VAD、单帧与流式检测。 |
 
