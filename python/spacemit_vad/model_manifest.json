@@ -12,6 +12,7 @@
         "zh": "使用 ONNX Runtime 检测语音段的起止位置，支持实时音频流。SDK 默认在 16 kHz 采样率下使用 512 个采样点的推理窗口。",
         "en": "Detects when speech starts and ends in streaming audio using ONNX Runtime. The SDK defaults to a 512-sample inference window at 16 kHz."
       },
+      "quantization": "FP32",
       "supported_platforms": ["K3"],
       "tasks": ["voice-activity-detection"],
       "revision": "1",
