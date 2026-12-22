@@ -516,7 +516,7 @@ PYBIND11_MODULE(_spacemit_vad, m) {
     // Module Info
     // -------------------------------------------------------------------------
 
-    m.attr("__version__") = "1.0.2";
+    m.attr("__version__") = "1.0.3";
     m.attr("__author__") = "SpacemiT";
 
     // Add a cleanup capsule - its destructor is called when module is unloaded
